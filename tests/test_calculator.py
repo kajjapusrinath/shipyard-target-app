@@ -1,5 +1,7 @@
-﻿from shipyard_demo.calculator import add, subtract, multiply, divide
-import pytest
+﻿import pytest
+
+from shipyard_demo.calculator import add, divide, multiply, subtract
+
 
 def test_add():
     assert add(10, 5) == 15
