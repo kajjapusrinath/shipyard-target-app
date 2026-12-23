@@ -7,7 +7,9 @@ authors = [
     { name = "kajjapusrinath", email = "kajjapusrinath@gmail.com" }
 ]
 requires-python = ">=3.12"
-dependencies = []
+dependencies = [
+    "pyyaml>=6.0.5",
+]
 
 [project.scripts]
 shipyard-target-app = "shipyard_target_app:main"
